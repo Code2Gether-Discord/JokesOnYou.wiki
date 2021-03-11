@@ -18,6 +18,7 @@ We try to follow Agile flow, meaning which we have the following columns:
 When creating a PR, don't forget to link an issue with "#" symbol.
 Also, keep in mind to target `dev` and not master branch.
 Follow every change create a new branch. Follow this pattern:
+
 `IssueNumber/docs/docName`- for documentation  
 `IssueNumber/feature/featureName`- for new features  
 `IssueNumber/bugfix/bugfixName`- for bugfixes  
