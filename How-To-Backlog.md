@@ -18,10 +18,10 @@ We try to follow Agile flow, meaning which we have the following columns:
 When creating a PR, don't forget to link an issue with "#" symbol.
 Also, keep in mind to target `dev` and not master branch.
 Follow every change create a new branch. Follow this pattern:
-`/docs/docName`- for documentation  
-`/feature/featureName`- for new features  
-`/bugfix/bugfixName`- for bugfixes  
-`/techdeb/techDebtName`- for refactoring  
+`IssueNumber/docs/docName`- for documentation  
+`IssueNumber/feature/featureName`- for new features  
+`IssueNumber/bugfix/bugfixName`- for bugfixes  
+`IssueNumber/techdeb/techDebtName`- for refactoring  
 Describe what you did, what changes have you made.
 
 At the end of every sprint (after review), `dev` branch gets merged to master.
