@@ -8,3 +8,4 @@ Welcome to the JokesOnYou wiki!
 
 # Learning:
 - [EF setup](EF-setup)
+- [Sorting Feature](Sorting-Feature)
